@@ -14,7 +14,7 @@ Antes de realizar cualquier cambio en el proyecto, configura el editor de Unity 
 
 ### 🔧 Ajustes necesarios
 
-En Unity asegurate que tienes bien esta configuración (normalmente viene de caja en versiones 6000.3.6f1):
+En Unity asegúrate de que tienes bien esta configuración (normalmente viene de caja en versiones 6000.3.6f1):
 
 **Edit → Project Settings → Editor**
 
@@ -37,7 +37,7 @@ Hace que los archivos del proyecto (escenas, prefabs, etc.) se guarden en format
 
 **Problemas si NO se activa:**
 - Archivos binarios imposibles de comparar
-- Conflictos que obligan a sobrescribir trabajo de otrosi
+- Conflictos que obligan a sobrescribir trabajo de otros
 
 ---
 
@@ -51,20 +51,22 @@ Este proyecto utiliza Git LFS para gestionar archivos grandes (modelos, texturas
 
 #### 1.2.1. Instalar Git LFS
 
-Descargar desde:
+Descargar desde:  
 https://git-lfs.com/
 
 O usar terminal:
 
 ```bash
 git lfs install
+```
 
 ---
 
-#### 1.2.1. Instalar Git LFS
+#### 1.2.2. Contenido de .gitattributes para Git LFS y CRLF/LF
 
-Los ficheros configurados para el uso de Git LFS se encuentran definidos en .gitattributes
+Los ficheros configurados para el uso de Git LFS se encuentran definidos en `.gitattributes`
 
+```bash
 $ cat .gitattributes
 *.png filter=lfs diff=lfs merge=lfs -text
 *.jpg filter=lfs diff=lfs merge=lfs -text
@@ -94,9 +96,9 @@ $ cat .gitattributes
 *.aac filter=lfs diff=lfs merge=lfs -text
 
 * text=auto
+```
 
-
-#### 📌 ¿Qué significa * text=auto?
+#### 📌 ¿Qué significa `* text=auto`?
 
 Esta configuración indica a Git que gestione automáticamente los finales de línea de los archivos de texto.
 
